@@ -1,0 +1,7 @@
+# Inventario de la flota: una línea por equipo.
+# ID   IP            DISCO (opcional: carpeta de datos bajo FLOTA_RAIZ_DATOS)
+# Las IP de este ejemplo son de documentación (RFC 5737). Copia este archivo a
+# vehiculos.txt (que git ignora) y pon tus equipos reales.
+101    192.0.2.10    ssd
+102    192.0.2.11    hdd
+103    192.0.2.12    ssd

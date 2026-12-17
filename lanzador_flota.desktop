@@ -1,0 +1,11 @@
+[Desktop Entry]
+# Copia este archivo a ~/.local/share/applications/ y cambia RUTA_DEL_REPO.
+Name=Soporte de flota
+Comment=Lanzador de herramientas de soporte remoto por SSH
+Exec=python3 RUTA_DEL_REPO/lanzador_flota.py
+Path=RUTA_DEL_REPO
+Icon=utilities-terminal
+Terminal=false
+Type=Application
+Categories=Utility;Network;
+StartupNotify=false

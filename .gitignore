@@ -1,0 +1,12 @@
+# Datos reales: nunca al repositorio
+vehiculos.txt
+config.env
+*.ppk
+id_*
+*.pem
+
+# Compilados
+lanzador_flota
+*.o
+__pycache__/
+*.pyc
