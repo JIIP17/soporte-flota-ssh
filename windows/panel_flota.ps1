@@ -1,4 +1,4 @@
-# panel_flota.ps1 - panel Windows Forms para operar la flota desde Windows.
+﻿# panel_flota.ps1 - panel Windows Forms para operar la flota desde Windows.
 # Ejecuta los scripts bash del repo dentro de WSL (la configuración y las
 # claves SSH se toman del lado de WSL: config.env y ~/.ssh).
 #

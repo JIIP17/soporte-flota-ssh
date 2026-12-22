@@ -1,4 +1,4 @@
-# tunel_ssh.ps1 - abre un túnel SSH a un equipo a través de un host de salto
+﻿# tunel_ssh.ps1 - abre un túnel SSH a un equipo a través de un host de salto
 # (bastión) con PuTTY/plink y Pageant, ejecuta un comando (o abre una sesión
 # interactiva) y cierra el túnel al terminar.
 #

@@ -1,4 +1,4 @@
-# descargar_log_plink.ps1 - descargador de logs con interfaz, solo Windows
+﻿# descargar_log_plink.ps1 - descargador de logs con interfaz, solo Windows
 # (PuTTY: plink.exe y pscp.exe en el PATH). No necesita WSL.
 #
 # Autenticación: clave cargada en Pageant (-agent). No se usan contraseñas.

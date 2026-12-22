@@ -16,5 +16,10 @@ if [[ -z "${IP:-}" ]]; then
 fi
 
 echo "Deteniendo '$PROCESO' en $ID ($IP)..."
-remoto "$IP" "pkill -9 '$PROCESO'" || echo "(no había un proceso con ese nombre)"
-echo "Proceso '$PROCESO' detenido."
+rc=0
+remoto "$IP" "pkill -9 '$PROCESO'" || rc=$?
+case $rc in
+    0) echo "Proceso '$PROCESO' detenido." ;;
+    1) echo "No había un proceso con ese nombre." ;;
+    *) echo "ERROR: falló la conexión o el comando (código $rc)."; exit 1 ;;
+esac
